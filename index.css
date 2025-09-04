@@ -1,0 +1,59 @@
+html {
+    background-color: hsl(47, 88%, 63%);
+    /* background-image: url(img/images.png); */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Card {
+    padding: 50px;
+    display: grid;
+    place-items: center;
+}
+
+.sefid {
+    width: 400px;
+    height: 500px;
+    background-color: whitesmoke;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 10px 10px;
+    text-align: center;
+}
+
+.ax {
+    margin: 20px;
+}
+
+.yellow {
+    margin-left: 30px;
+    width: 80px;
+    height: 25px;
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 3px;
+    padding: 2px;
+    font-size: bold;
+}
+
+.text {
+    text-align: left;
+    margin-left: 30px;
+}
+
+.headd {
+    color: hsl(47, 88%, 63%);;
+}
+
+.parag {
+    color: hsl(0, 0%, 42%);
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+} 
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    margin-right: 5px;
+}
